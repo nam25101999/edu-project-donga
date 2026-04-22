@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-glass-bg: var(--glass-bg);
+  --color-glass-border: var(--glass-border);
+  --color-glass-highlight: var(--glass-highlight);
+  
+  --color-background: var(--bg-main);
+  --color-foreground: var(--text-main);
+  --color-border: var(--border-main);
+  --color-primary: var(--primary-main);
+  --color-muted: var(--muted-main);
+  --color-accent: var(--accent-main);
+
+  --radius-glass: 16px;
+  --font-sans: "Inter", "Outfit", system-ui, sans-serif;
+}
+
+:root {
+  /* Dark Theme (Default) */
+  --bg-main: hsl(222.2 84% 4.9%);
+  --text-main: hsl(210 40% 98%);
+  --border-main: hsl(217.2 32.6% 17.5%);
+  --primary-main: hsl(210 40% 98%);
+  --muted-main: hsl(217.2 32.6% 17.5%);
+  --accent-main: hsl(217.2 32.6% 17.5%);
+  
+  --glass-bg: rgba(17, 25, 40, 0.75);
+  --glass-border: rgba(255, 255, 255, 0.125);
+  --glass-highlight: rgba(255, 255, 255, 0.05);
+
+  --gradient-1: hsla(253,16%,7%,1);
+  --gradient-2: hsla(225,39%,30%,1);
+  --gradient-3: hsla(339,49%,30%,1);
+}
+
+.light-mode {
+  /* Light Theme Overrides */
+  --bg-main: hsl(210 40% 98%);
+  --text-main: hsl(0 0% 0%);
+  --border-main: hsl(214.3 31.8% 91.4%);
+  --primary-main: hsl(221.2 83.2% 53.3%);
+  --muted-main: hsl(210 40% 96.1%);
+  --accent-main: hsl(210 40% 96.1%);
+  
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-highlight: rgba(0, 0, 0, 0.02);
+
+  --gradient-1: hsla(210, 40%, 98%, 1);
+  --gradient-2: hsla(217, 91%, 91%, 1);
+  --gradient-3: hsla(253, 91%, 95%, 1);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased transition-colors duration-500;
+    background-image: 
+      radial-gradient(at 0% 0%, var(--gradient-1) 0, transparent 50%), 
+      radial-gradient(at 50% 0%, var(--gradient-2) 0, transparent 50%), 
+      radial-gradient(at 100% 0%, var(--gradient-3) 0, transparent 50%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+@utility glass-card {
+  background: var(--color-glass-bg);
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  border: 1px solid var(--color-glass-border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+}
+
+@utility glass-morphism {
+  @apply glass-card rounded-[--radius-glass];
+}
+
+@utility custom-scrollbar {
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+  }
+  &::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.2);
+  }
+}
+
+@utility no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility table-container {
+  @apply overflow-x-auto custom-scrollbar;
+  -webkit-overflow-scrolling: touch;
+}
+

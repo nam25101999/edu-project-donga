@@ -1,0 +1,15 @@
+{
+  "common": {
+    "loading": "로딩 중...",
+    "error": "오류",
+    "success": "성공"
+  },
+  "nav": {
+    "dashboard": "대시보드",
+    "users": "사용자",
+    "settings": "설정"
+  },
+  "users": {
+    "all_departments": "전체 학부"
+  }
+}

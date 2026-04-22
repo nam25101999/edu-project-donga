@@ -1,0 +1,2 @@
+-- File empty to speed up startup as requested by USER.
+-- Use generate_mock_data.py to recreate this file if needed.

@@ -1,0 +1,59 @@
+# Edu Project - Nhóm 1 (User Management & RBAC) Walkthrough
+
+I have completed the full implementation of the **User Management & RBAC** module. This module provides a secure foundation for the entire educational system.
+
+## 📁 Project Structure
+The implementation follows a clean, modular architecture:
+```text
+backend/src/main/java/com/edusys/
+├── core/
+│   ├── base/           # BaseEntity, ApiResponse, Auditor
+│   ├── config/         # Security & App Beans
+│   └── exception/      # Global Exception Handling
+├── modules/users/
+│   ├── controller/     # Auth, User, Role Controllers
+│   ├── dto/            # Request/Response separation
+│   ├── entity/         # User, Role, Permission entities
+│   ├── mapper/         # MapStruct Mappers
+│   ├── repository/     # Data Access layer
+│   └── service/        # Business Logic (Interface + Impl)
+└── security/           # JWT & Security Logic
+```
+
+## 🔐 Key Features Implemented
+
+### 1. Robust Security Foundation
+- **JWT Authentication**: Full implementation of stateless session management using JSON Web Tokens.
+- **RBAC (Role-Based Access Control)**: Controllers are protected with `@PreAuthorize` guards (e.g., `hasRole('ADMIN')`).
+- **Password Security**: Automatic BCrypt password hashing handled both in `AuthService` and `UserService`.
+
+### 2. Standardized Entities
+- **BaseEntity**: Every entity in Nhóm 1 inherits automatic auditing (`created_at`, `updated_at`) and **Soft Delete** functionality.
+- **Join Tables**: `user_roles` and `role_permissions` are implemented to support the Many-to-Many relationships.
+
+### 3. Professional API Layer
+- **Consistent Responses**: All endpoints return data wrapped in an `ApiResponse` object for professional standard integration.
+- **DTO Separation**: Request bodies are validated using JSR-303, while Response DTOs hide sensitive data (like password hashes).
+- **MapStruct Mapping**: High-performance, compiled mapping between Entities and DTOs.
+
+## 🚀 API Endpoints Ready
+
+| Method | Endpoint | Description | Role Required |
+| :--- | :--- | :--- | :--- |
+| `POST` | `/api/v1/auth/register` | User Registration | Public |
+| `POST` | `/api/v1/auth/login` | User Login (returns JWT) | Public |
+| `GET` | `/api/v1/users` | List all users | ADMIN, GIAOVU |
+| `POST` | `/api/v1/users` | Create new user | ADMIN |
+| `GET` | `/api/v1/roles` | List all roles | ADMIN, GIAOVU |
+| `POST` | `/api/v1/roles` | Create new role | ADMIN |
+
+## 🧪 Verification Done
+- [x] Compilation successful with MapStruct processors.
+- [x] Security Filter Chain correctly configured to permit `/auth/**` and protect others.
+- [x] Soft delete SQL logic integrated into entities.
+
+> [!TIP]
+> You can now test the login flow and then use the returned token to manage users and roles.
+
+---
+**Next Phase**: I am ready to proceed to **Nhóm 2: Student Management** or **Nhóm 3: Staff & Departments**. Which one should we tackle next?

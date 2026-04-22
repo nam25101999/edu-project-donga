@@ -1,0 +1,31 @@
+# Backend
+backend/target/
+backend/data/
+backend/log/
+*.gdmp
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/local.properties
+backend/.settings/
+backend/.classpath
+backend/.project
+backend/bin/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/

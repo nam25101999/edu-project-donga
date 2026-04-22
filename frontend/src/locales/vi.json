@@ -1,0 +1,279 @@
+{
+  "common": {
+    "save": "Lưu thay đổi",
+    "cancel": "Hủy",
+    "search": "Tìm kiếm...",
+    "actions": "Thao tác",
+    "delete": "Xóa",
+    "edit": "Sửa",
+    "loading": "Đang tải...",
+    "success": "Thành công",
+    "error": "Lỗi",
+    "confirm": "Xác nhận",
+    "logout": "Đăng xuất",
+    "active": "Đang hoạt động",
+    "inactive": "Ngừng hoạt động",
+    "filter": "Bộ lọc",
+    "clear_filters": "Xóa tất cả bộ lọc",
+    "add_new": "Thêm mới",
+    "status": "Trạng thái",
+    "role": "Vai trò",
+    "previous": "Trước",
+    "next": "Sau",
+    "showing": "Hiển thị {{count}} trên tổng số {{total}}",
+    "page": "Trang {{current}}/{{total}}",
+    "description": "Mô tả",
+    "contact": "Liên hệ",
+    "no_description": "Chưa có mô tả",
+    "permissions": "quyền hạn"
+  },
+  "nav": {
+    "dashboard": "Bảng điều khiển",
+    "overview": "Tổng quan",
+    "users": "Người dùng",
+    "departments": "Khoa đào tạo",
+    "courses": "Môn học",
+    "settings": "Thông tin cá nhân",
+    "profile": "Hồ sơ cá nhân",
+    "user_management": "Quản lý người dùng",
+    "department_management": "Quản lý Khoa",
+    "course_management": "Quản lý môn học",
+    "news": "Tin tức & Thông báo",
+    "infrastructure": "Cơ sở vật chất",
+    "positions": "Quản lý Chức vụ"
+  },
+  "news": {
+    "title": "Quản lý Tin tức",
+    "search_placeholder": "Tìm kiếm bài viết...",
+    "add_new": "Đăng tin mới",
+    "all_statuses": "Tất cả trạng thái",
+    "status": {
+      "DRAFT": "Bản nháp",
+      "PUBLISHED": "Đã đăng",
+      "ARCHIVED": "Lưu trữ"
+    },
+    "table": {
+      "article": "Bài viết",
+      "author": "Tác giả",
+      "tags": "Thẻ",
+      "views": "Lượt xem",
+      "status": "Trạng thái",
+      "date": "Ngày đăng"
+    },
+    "modal": {
+      "add_title": "Tạo bài viết mới",
+      "edit_title": "Chỉnh sửa bài viết",
+      "title_label": "Tiêu đề bài viết",
+      "summary_label": "Tóm tắt ngắn",
+      "content_label": "Nội dung chi tiết",
+      "tags_label": "Gắn thẻ phân loại",
+      "status_label": "Trạng thái hiển thị",
+      "thumbnail_label": "Ảnh minh họa (URL)",
+      "slug_preview": "Đường dẫn bài viết:"
+    }
+  },
+  "infrastructure": {
+    "title": "Quản lý Cơ sở vật chất",
+    "tabs": {
+      "buildings": "Tòa nhà",
+      "floors": "Tầng",
+      "rooms": "Phòng học"
+    },
+    "buildings": {
+      "add_new": "Thêm tòa nhà",
+      "code": "Mã tòa nhà",
+      "name": "Tên tòa nhà",
+      "location": "Vị trí / Khu vực"
+    },
+    "floors": {
+      "add_new": "Thêm tầng",
+      "number": "Số tầng",
+      "name": "Tên tầng"
+    },
+    "rooms": {
+      "add_new": "Thêm phòng",
+      "number": "Số phòng",
+      "type": "Loại phòng",
+      "capacity": "Sức chứa",
+      "building": "Tòa nhà",
+      "floor": "Tầng"
+    }
+  },
+  "users": {
+    "title": "Danh sách người dùng",
+    "search_placeholder": "Tìm kiếm người dùng...",
+    "filter_title": "Bộ lọc người dùng",
+    "all_roles": "Tất cả vai trò",
+    "all_statuses": "Tất cả trạng thái",
+    "all_departments": "Tất cả khoa",
+    "department": "Khoa phụ trách",
+    "active": "Đang hoạt động",
+    "inactive": "Tạm khóa",
+    "table": {
+      "user": "Người dùng",
+      "identifier": "Định danh",
+      "roles": "Vai trò",
+      "status": "Trạng thái",
+      "actions": "Thao tác"
+    },
+    "modal": {
+      "add_title": "Thêm người dùng mới",
+      "edit_title": "Chỉnh sửa người dùng",
+      "username": "Tên đăng nhập",
+      "password": "Mật khẩu",
+      "password_placeholder": "Tối thiểu 6 ký tự",
+      "password_edit_placeholder": "Để trống nếu không đổi",
+      "full_name": "Họ và tên",
+      "email": "Email",
+      "roles_title": "Vai trò hệ thống",
+      "account_status": "Trạng thái tài khoản",
+      "status_desc": "Cấp quyền truy cập hệ thống",
+      "save_loading": "Đang lưu...",
+      "save": "Tạo tài khoản",
+      "update": "Cập nhật tài khoản"
+    },
+    "messages": {
+      "create_success": "Tạo người dùng mới thành công",
+      "update_success": "Cập nhật người dùng thành công",
+      "delete_success": "Xóa người dùng thành công",
+      "delete_confirm": "Bạn có chắc chắn muốn xóa người dùng \"{{name}}\"?",
+      "password_required": "Mật khẩu là bắt buộc khi tạo mới",
+      "save_error": "Có lỗi xảy ra khi lưu người dùng"
+    },
+    "tabs": {
+      "accounts": "Tài khoản",
+      "roles": "Vai trò"
+    }
+  },
+  "roles": {
+    "title": "Quản lý Vai trò",
+    "search_placeholder": "Tìm kiếm vai trò...",
+    "add_new": "Thêm vai trò mới",
+    "table": {
+      "code": "Mã vai trò",
+      "name": "Tên vai trò",
+      "description": "Mô tả",
+      "status": "Trạng thái",
+      "is_system": "Hệ thống"
+    },
+    "modal": {
+      "add_title": "Thêm vai trò mới",
+      "edit_title": "Chỉnh sửa vai trò",
+      "code": "Mã nhận diện",
+      "code_placeholder": "VD: ADMIN, MANAGER...",
+      "name": "Tên hiển thị",
+      "name_placeholder": "VD: Quản trị viên, Quản lý...",
+      "description": "Mô tả ngắn"
+    },
+    "messages": {
+      "create_success": "Tạo vai trò mới thành công",
+      "update_success": "Cập nhật vai trò thành công",
+      "delete_success": "Xóa vai trò thành công",
+      "delete_confirm": "Bạn có chắc chắn muốn xóa vai trò \"{{name}}\"?",
+      "delete_system_error": "Không thể xóa vai trò hệ thống"
+    }
+  },
+  "departments": {
+    "title": "Danh sách Khoa đào tạo",
+    "search_placeholder": "Tìm kiếm khoa...",
+    "add_new": "Thêm Khoa mới",
+    "code": "Mã Khoa",
+    "name": "Tên Khoa",
+    "table": {
+      "name": "Tên Khoa",
+      "code": "Mã Khoa",
+      "head": "Trưởng khoa",
+      "stats": "Thống kê",
+      "programs": "Chương trình",
+      "students": "Sinh viên"
+    }
+  },
+  "courses": {
+    "title": "Danh sách Môn học",
+    "search_placeholder": "Tìm kiếm môn học...",
+    "add_new": "Thêm môn học",
+    "table": {
+      "name": "Tên môn học",
+      "code": "Mã môn",
+      "credits": "Số tín chỉ",
+      "hours": "Tổng số tiết",
+      "type": "Loại môn",
+      "theory": "Lý thuyết",
+      "practice": "Thực hành"
+    }
+  },
+  "dashboard": {
+    "welcome": "Xin chào, {{name}}",
+    "subtitle": "Dưới đây là tóm tắt hoạt động hệ thống ngày hôm nay.",
+    "total_students": "Tổng sinh viên",
+    "total_staff": "Giảng viên & NV",
+    "total_revenue": "Học phí thu được",
+    "active_courses": "Môn học đang mở",
+    "trends": "Xu hướng tham gia",
+    "student": "Sinh viên",
+    "staff": "Giảng viên",
+    "recent_activity": "Hoạt động gần đây",
+    "no_activity": "Không có hoạt động gần đây",
+    "view_all_logs": "Xem tất cả nhật ký"
+  },
+  "settings": {
+    "title": "Thông tin cá nhân",
+    "description": "Tùy chỉnh giao diện và cấu hình trải nghiệm cá nhân của bạn",
+    "tabs": {
+      "interface": "Giao diện",
+      "notifications": "Thông báo",
+      "security": "Bảo mật",
+      "language": "Ngôn ngữ",
+      "devices": "Thiết bị"
+    },
+    "interface": {
+      "title": "Chủ đề giao diện",
+      "dark": "Chế độ tối",
+      "dark_desc": "Giao diện huyền bí, bảo vệ mắt",
+      "light": "Chế độ sáng",
+      "light_desc": "Giao diện rực rỡ, năng động"
+    },
+    "notifications": {
+      "title": "Thông báo hệ thống",
+      "desc": "Nhận thông báo về lịch học và kết quả thi",
+      "email": "Thông báo Email",
+      "email_desc": "Nhận thông báo qua địa chỉ email cá nhân",
+      "browser": "Thông báo trình duyệt",
+      "browser_desc": "Thông báo đẩy trực tiếp trên trình duyệt",
+      "academic": "Thông báo học thuật",
+      "academic_desc": "Lịch học, lịch thi và kết quả điểm số",
+      "marketing": "Thông báo tin tức",
+      "marketing_desc": "Sự kiện sinh viên, học bổng và câu lạc bộ"
+    },
+    "language": {
+      "title": "Ngôn ngữ hiển thị",
+      "current": "Tiếng Việt"
+    }
+  },
+  "profile": {
+    "title": "Thông tin cá nhân",
+    "basic_info": "Thông tin cơ bản",
+    "basic_desc": "Cập nhật họ tên và địa chỉ email của bạn",
+    "academic_info": "Thông tin học tập",
+    "staff_info": "Thông tin công tác",
+    "academic_desc": "Thông tin chi tiết về vai trò của bạn trong hệ thống",
+    "full_name": "Họ và tên",
+    "email": "Địa chỉ Email",
+    "phone": "Số điện thoại",
+    "username": "Tên đăng nhập",
+    "uid": "Mã định danh (UID)",
+    "mssv": "Mã số sinh viên (MSSV)",
+    "employee_code": "Mã nhân viên",
+    "department": "Khoa / Phòng ban",
+    "major": "Ngành học",
+    "class": "Lớp hành chính",
+    "cohort": "Khóa học",
+    "position": "Chức vụ",
+    "security": "Bảo mật & Mật khẩu",
+    "change_password": "Đổi mật khẩu",
+    "password_desc": "Đảm bảo mật khẩu của bạn mạnh để bảo vệ tài khoản",
+    "old_password": "Mật khẩu hiện tại",
+    "new_password": "Mật khẩu mới",
+    "confirm_password": "Xác nhận mật khẩu"
+  }
+}

@@ -1,0 +1,49 @@
+spring:
+  main:
+    allow-circular-references: true
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=EduDb;encrypt=true;trustServerCertificate=true
+    username: sa
+    password: ${SQL_SERVER_PASSWORD:YourStrong@Pass123}
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+  sql:
+    init:
+      mode: always
+      encoding: UTF-8
+      data-locations: classpath:data/user.sql
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: nam102154@donga.edu.vn
+    password: efho zbwf vhoa fjhf
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+  jpa:
+    hibernate:
+      ddl-auto: update
+      dialect: org.hibernate.dialect.SQLServerDialect
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        type:
+          preferred_java_type_for_sql_national_character: java.lang.String
+    defer-datasource-initialization: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.edusys: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+
+jwt:
+  secret: "404E635266556A586E327235753878214125442A472D4B6150645367566B5970337336763979244226452948404D6351"
+  access-token-expiration: 3600000 
+  refresh-token-expiration: 604800000
